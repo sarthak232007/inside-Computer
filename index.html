@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inside The Machine -Computer Simulation</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="vignette"></div>
+    <canvas id="simulationCanvas"></canvas>
+
+    <div id="ui-overlay">
+        <h1 id="zone-title">INITIALIZING...</h1>
+        <p id="zone-desc">Establishing connection to mainframe.</p>
+        <div class="scroll-instruction">
+            <svg class="mouse-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="7"></rect>
+                <circle cx="12" cy="8" r="1.5"></circle>
+            </svg>
+            <span>Scroll horizontally to traverse systems. Move mouse to interact.</span>
+        </div>
+    </div>
+
+    <div id="hologram-panel" class="hidden">
+        <div class="hologram-header">
+            <h2 id="holo-title">PART NAME</h2>
+            <button id="holo-close">&times;</button>
+        </div>
+        <div class="hologram-body">
+            <p id="holo-desc">Actual function description goes here...</p>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
